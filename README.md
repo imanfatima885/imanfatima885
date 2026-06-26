@@ -4,4 +4,4 @@ Software Engineering undergraduate passionate about Machine Learning, Data Scien
 
 Currently building machine learning projects and conducting AI research.
 
- LinkedIn: linkedin.com/in/iman-fatima-ai
+ LinkedIn: https://www.linkedin.com/in/iman-fatima-ai/
